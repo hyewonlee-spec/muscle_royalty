@@ -12,6 +12,6 @@
     "lucide-react": "0.468.0"
   },
   "devDependencies": {},
-  "name": "muscle-royalty-install-safe-base",
+  "name": "muscle-royalty-pnpm-base",
   "private": true
 }
